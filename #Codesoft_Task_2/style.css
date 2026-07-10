@@ -1,0 +1,75 @@
+
+body{
+     background:linear-gradient(45deg,#35f500,#fa02f6)
+}
+.header ul{
+     list-style-type:none;
+       overflow: hidden;
+    text-align: center;
+    width:1600px;
+    height:120px;
+    border-radius: 16px;
+    padding: 0px;
+    border: 0px;
+    background-color:aqua;
+    display: grid;
+    align-items: center;
+    justify-content: center;
+    
+}
+.header li{
+    float: left;
+}
+
+.header a{
+     text-decoration: none;
+    cursor: pointer;
+    color: rgb(0, 0, 0);
+    text-decoration: none;
+    text-align: center;
+    border:none;
+    width: 300px;
+    height: 300px;
+    border-radius: 36px;
+    margin: 10px;
+    font-size: 25px;
+
+}
+.header button{
+    width:120px;
+    height: 60px;
+    border-radius: 16px;
+    background-color: aqua;
+    border: 0px;
+}
+
+.info2{
+    height:1000px;
+    padding-left: 100px;
+    padding-top: 60px;
+
+}
+.img1{
+    justify-content: center;
+    align-items: center;
+    padding-left: 600px;
+    padding-right: 500px;
+    padding-top: 100px;
+    
+}
+.f{
+  text-align: center;
+  align-items: center;
+  padding-left: 100px;
+  color: var(--text-muted);
+  font-size: 25px;
+  padding-top: 120px;
+  border-top: 1px solid var(--border);
+  margin-top: 13px;
+
+}
+.link{
+    text-align: center;
+   text-decoration: none;
+   
+}
